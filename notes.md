@@ -1,6 +1,6 @@
 # CS 260 Notes
 
-This file represents what I have learned about web programming.
+This file represents what I have learned about web programming. /n
 I don't know how to make cd work yet!
 
 - [My startup](https://startup.cs260.click)
